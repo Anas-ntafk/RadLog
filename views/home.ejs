@@ -1,6 +1,6 @@
 <%- include('./partials/head') %>
 <body>
-
+ <%- include('./partials/nav') %>
     <% if (user) { %>
         <h1>Welcome to RadLog, <%= user.username %></h1>
         <form action="/auth/signout?_method=DELETE" method="POST">
@@ -8,7 +8,7 @@
         </form>
         <p><a href="/dashboard">View Dashboard</a></p>
     <% } else { %>
-        <h1>Welcome to the app!</h1>
+        <h1>Welcome to RadLog!</h1>
         <a href="/auth/signup/">Sign Up</a>
         <a href="/auth/signin">Sign In</a>
     <% } %>

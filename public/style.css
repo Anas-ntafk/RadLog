@@ -1,0 +1,68 @@
+:root {
+  --blue: #4dabf7;
+  --dark: #1e1e1e;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 16px;
+  font-family: "Nunito", sans-serif;
+  color: var(--dark);
+  background: var(--white);
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 16px 24px;
+  background: var(--blue);
+  border: 2px solid var(--dark);
+  border-radius: 14px;
+}
+
+nav a,
+nav button {
+  color: var(--dark);
+  font: inherit;
+  text-decoration: none;
+}
+
+.brand {
+  font-size: 1.4rem;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+}
+
+.nav-links > * + * {
+  margin-left: 12px;
+  padding-left: 12px;
+  border-left: 2px solid var(--dark);
+}
+
+.nav-links form {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.nav-links button {
+  padding: 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.nav-links a:hover,
+.nav-links button:hover {
+  text-decoration: underline;
+}
