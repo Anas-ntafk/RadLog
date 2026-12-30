@@ -3,12 +3,10 @@
  <%- include('./partials/nav') %>
     <% if (user) { %>
         <h1>Welcome to RadLog, <%= user.username %></h1>
-        <form action="/auth/signout?_method=DELETE" method="POST">
-            <button type="submit">Sign Out</button>
-        </form>
-        <p><a href="/dashboard">View Dashboard</a></p>
+        <p><a href="/dashboard">Get Started</a></p>
     <% } else { %>
         <h1>Welcome to RadLog!</h1>
+        <p>RadLog is your digital procedure logbook. Record each exam from clinical training and track your progress towards graduation.</p>
         <a href="/auth/signup/">Sign Up</a>
         <a href="/auth/signin">Sign In</a>
     <% } %>

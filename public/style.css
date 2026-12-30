@@ -1,19 +1,10 @@
-:root {
-  --blue: #4dabf7;
-  --dark: #1e1e1e;
-  --white: #ffffff;
-}
-
-* {
-  box-sizing: border-box;
-}
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@500;700&display=swap");
 
 body {
   margin: 0;
-  padding: 16px;
-  font-family: "Nunito", sans-serif;
-  color: var(--dark);
-  background: var(--white);
+  padding: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  background: #f5f8fb;
 }
 
 nav {
@@ -22,47 +13,41 @@ nav {
   align-items: center;
   flex-wrap: wrap;
   gap: 12px;
-  padding: 16px 24px;
-  background: var(--blue);
-  border: 2px solid var(--dark);
-  border-radius: 14px;
+  padding: 16px 32px;
+  background: #0b1f3a;
+  border-bottom: 3px solid #67e8f9;
 }
 
-nav a,
-nav button {
-  color: var(--dark);
-  font: inherit;
+nav .brand {
+  color: #ffffff;
+  font-size: 1.35rem;
+  font-weight: 700;
   text-decoration: none;
-}
-
-.brand {
-  font-size: 1.4rem;
 }
 
 .nav-links {
   display: flex;
   align-items: center;
-}
-
-.nav-links > * + * {
-  margin-left: 12px;
-  padding-left: 12px;
-  border-left: 2px solid var(--dark);
+  gap: 28px;
 }
 
 .nav-links form {
-  margin-top: 0;
-  margin-bottom: 0;
+  margin: 0;
 }
 
+.nav-links a,
 .nav-links button {
   padding: 0;
-  background: none;
   border: none;
+  background: none;
+  color: #cbd5e1;
+  font: inherit;
+  font-weight: 500;
+  text-decoration: none;
   cursor: pointer;
 }
 
 .nav-links a:hover,
 .nav-links button:hover {
-  text-decoration: underline;
+  color: #67e8f9;
 }
